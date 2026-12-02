@@ -1,17 +1,17 @@
 #!/usr/bin/env python
-"""评估入口: 在仓库根目录下运行
+"""Evaluation entry point. Run from the repository root:
 
     python scripts/run_evaluate.py
-    python scripts/run_evaluate.py --test-manual ... --test-bert ... --weights ...
+    python scripts/run_evaluate.py --test-manual ... --test-bert ... --weights ... --scalers ...
 
-参数说明见 `python scripts/run_evaluate.py --help`,或直接看 src/evaluate.py 顶部的文档。
+See --help or src/evaluate.py for available arguments.
 """
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from src.evaluate import main  # noqa: E402
+from src.evaluate import cli  # noqa: E402
 
 if __name__ == '__main__':
-    main()
+    cli()
